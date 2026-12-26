@@ -33,17 +33,3 @@ Interaktív, magyar nyelvű logikai és gondolkodásfejlesztő webalkalmazás el
 | 10 | **Varázsgép** | Bemenet–kimenet szabályok és titkos átalakítások kitalálása |
 | 11 | **Idő-Manó** | Napi ritmus, időrend és órás összefüggések |
 | 12 | **Torony-Építő** | Korongok/gyűrűk mozgatása és rendezése szabályok szerint
-
-*(A képernyőmentés alacsony felbontása miatt a kártyák apróbb címkéi és a pontos módszertani címkék a forráskódból pontosítandók.)*
-
-## 📁 Ajánlott projektstruktúra
-
-```text
-.
-├── index.html            # Főoldal, „Mai 3 Kaland” és kártyarács
-├── styles/               # Reszponzív és pasztell tematikus stíluslapok
-├── js/
-│   ├── app.js            # Állapotkezelés, napi kaland, mentés
-│   ├── audio.js          # Magyar hangalámondás és hangeffektek
-│   └── games/            # A 12 logikai játék moduljai
-└── assets/               # Ikonok, illusztrációk, hangfájlok
